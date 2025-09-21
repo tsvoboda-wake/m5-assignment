@@ -1,0 +1,8 @@
+.priority {
+  color: red;
+}
+
+.strikeout {
+  color: gray;
+  text-decoration: line-through;
+}
